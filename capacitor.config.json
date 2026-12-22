@@ -1,0 +1,8 @@
+{
+  "appId": "com.rmsberasia.wallpaperaiultra",
+  "appName": "WallpaperAI Ultra",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
